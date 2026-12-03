@@ -1,11 +1,11 @@
 ###  Hello! I'm Kathryn 
 
-- I'm currently a Computer Science student majoring in Software Engineering in INTI International University Malaysia.
+- I'm currently working as a Software Engineer in R&D
 - Studied Computer Engineering in Washington State University.
 - Interested in coding and electronics.
-- Learning Python
+- Learning FDE track
 
-:wrench: I'm currently working on: Hand Gesture Recognition on an OpenAuto Headunit 
+:wrench: I'm currently working on: Advent of Code '26
 
  > :smile:Learning More.
 
