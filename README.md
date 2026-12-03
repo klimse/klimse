@@ -9,6 +9,4 @@
 
  > :smile:Learning More.
 
-
-
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=klimse&layout=compact)
+[![klimse's GitHubCard](https://githubcard.com/klimse.svg?d=Iuj4sX-cwg_j)](https://githubcard.com/klimse/card?utm_source=github&utm_medium=readme)
